@@ -1,11 +1,11 @@
-# Deteksi Orang pada Video menggunakan Computer Vision
+# Deteksi Manusia dan Benda pada Video menggunakan Computer Vision
 
 ##Adelia Shabira 
 ##20230040194
 ##TI23E
 ## Deskripsi
 Proyek ini merupakan tugas mata kuliah Video Analytics / Computer Vision
-yang bertujuan untuk mendeteksi keberadaan manusia pada video menggunakan
+yang bertujuan untuk mendeteksi keberadaan manusia dan benda pada video menggunakan
 Python, OpenCV, dan CVZone.
 
 ## Teknologi yang Digunakan
